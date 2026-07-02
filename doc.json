@@ -1,0 +1,35 @@
+{
+  "name": "dynmap",
+  "description": "Live web map of the active world with player markers, rendered with BrickCartographer",
+  "author": "Kmschr",
+  "config": {
+    "port": {
+      "description": "Port to host the map website on",
+      "type": "number",
+      "default": 8480
+    },
+    "world": {
+      "description": "World name to display (blank = most recently modified world)",
+      "type": "string",
+      "default": ""
+    },
+    "save-interval": {
+      "description": "Minutes between automatic world saves so the map stays fresh (0 to disable)",
+      "type": "number",
+      "default": 5
+    },
+    "player-poll-interval": {
+      "description": "Seconds between player position updates on the map",
+      "type": "number",
+      "default": 2
+    }
+  },
+  "commands": [
+    {
+      "name": "!dynmap",
+      "description": "Prints the map URL",
+      "example": "!dynmap",
+      "args": []
+    }
+  ]
+}

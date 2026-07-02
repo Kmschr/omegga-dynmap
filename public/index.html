@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Brickadia Dynmap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map-container">
+    <canvas class="map-canvas"></canvas>
+    <div id="markers"></div>
+    <div id="hud">
+      <div id="world-name">loading…</div>
+      <div id="player-count"></div>
+    </div>
+    <div id="controls">
+      <button id="zoom-in" title="Zoom in">+</button>
+      <button id="zoom-out" title="Zoom out">−</button>
+      <button id="rotate-ccw" title="Rotate counter-clockwise">⟲</button>
+      <button id="rotate-cw" title="Rotate clockwise">⟳</button>
+      <button id="home" title="Reset view">⌂</button>
+    </div>
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+    </div>
+    <div id="error" class="hidden"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
